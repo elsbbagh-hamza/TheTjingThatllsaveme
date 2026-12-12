@@ -1,11 +1,11 @@
 {
   "name": "AFK Bot",
-  "bot-account": {
+  "bot-account": "bot"
     "username": "admin",
     "password": "",
     "type": "offline"
   },
-  "server": {
+  "server": "croclatessmp"
     "ip": "croclatessmp.aternos.me",
     "port": 45850,
     "version": "26.2",
